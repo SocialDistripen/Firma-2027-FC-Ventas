@@ -107,55 +107,58 @@ function generarFirmaHTML(data: SignatureData): string {
 
       <!-- CERTIFICADOS -->
       <tr>
-        <td style="border-top:0px solid #ddd;padding:5px 0px 5px 0px" colspan="3">
-          <table cellspacing="0" cellpadding="0" border="0" width="100%">
+        <td colspan="3" style="padding:5px 0;border-top:0;">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation"
+            style="width:100%;table-layout:fixed;border-collapse:collapse;">
             <tbody>
               <tr>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/EQA.png" width="32" height="32" alt="EQA" style="height:32px;width:auto;max-width:100%;display:block;margin:0 auto;">
-                  
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/EQA.png"
+                    alt="EQA" height="50"
+                    style="display:block;height:50px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Fenalco.png" alt="Fenalco Solidario" width="28" height="28" style="height:28px;width:auto;max-width:100%;display:block;margin:0 auto;">
-                  
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Fenalco.png"
+                    alt="Fenalco Solidario" height="35"
+                    style="display:block;height:35px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Smeta.png" alt="SMETA" width="24" height="24" style="height:24px;width:auto;max-width:100%;display:block;margin:0 auto;">
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Certificados%20Distripen/SEDEX.png"
+                    alt="SEDEX" height="23"
+                    style="display:block;height:23px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png" alt="Ecovadis" width="20" height="20" style="height:20px;width:auto;max-width:100%;display:block;margin:0 auto;">
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png"
+                    alt="EcoVadis" height="21"
+                    style="display:block;height:21px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
               </tr>
               <tr>
-                <td style="text-align:center;vertical-align:center;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">ISO 9001 Calidad
-                  </font></b></p>
-                  
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>ISO 9001 Calidad</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Carbono Neutro
-                  </font></b></p>
-                  
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Carbono Neutro</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Comercio Ético                
-                  </font></b></p>
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Comercio Ético</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Sostenibilidad y <br>Resp. Social
-                  </font></b></p>
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Sostenibilidad y<br>Resp. Social</b>
+                  </p>
                 </td>
               </tr>
-              
             </tbody>
           </table>
         </td>
       </tr>
-
       <!-- BANNERS -->
       <tr>
         <td style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;" colspan="3">
@@ -164,11 +167,7 @@ function generarFirmaHTML(data: SignatureData): string {
               <img src="https://distripen.com/images/Banner-Correo-blog.png" alt="Banner Blog" width="700" style="width:100%;max-width:700px;height:auto;display:block;">
             </a>
           </p>
-          <p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0;text-align:center;">
-            <a rel="noopener noreferrer" href="https://distripen.com/" target="_blank">
-              <img src="http://distripen.com/images/base-firma_banner.gif" alt="Banner Distripen" width="700" style="width:100%;max-width:700px;height:auto;display:block;">
-            </a>
-          </p>
+          
           <!-- AVISO LEGAL -->
           <p style="margin-top:15px;margin-right:0;margin-bottom:0;margin-left:0;text-align:justify;">
   Si desea diligenciar la encuesta de calidad, por favor ingrese 
