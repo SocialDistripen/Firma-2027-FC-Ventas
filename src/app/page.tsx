@@ -260,7 +260,7 @@ export default function Home() {
     {
       name: "telefono",
       label: "Teléfono / WhatsApp",
-      placeholder: "Ej: 310 674 9048 | (601) 482 4377",
+      placeholder: "Ej: 310 674 9048",
       required: false,
       type: "text",
     },
