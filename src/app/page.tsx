@@ -51,7 +51,7 @@ export function generarFirmaHTML(data: SignatureData): string {
 <tbody>
 <tr>
 <td width="180" valign="middle" align="center" style="width:180px;padding:0;">
-<img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Logo.png" alt="Logo Distripen" width="175" height="116" border="0" style="width:175px;height:116px;display:block;border:0;margin:0 auto;">
+<img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Logo.png" alt="Logo Distripen" width="175" height="116" border="0" style="width:150px;height:auto;display:block;border:0;margin:0 auto;">
 </td>
 <td width="250" valign="middle" style="width:250px;padding:0 8px;">
 <p style="margin:0;font-family:'Arial Black','Arial Bold',Gadget,sans-serif;font-size:18px;font-weight:900;color:#333333;line-height:1.2;">${nombre}</p>
